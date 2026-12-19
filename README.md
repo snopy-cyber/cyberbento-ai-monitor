@@ -1,3 +1,5 @@
+![CyberBento AI Monitor Dashboard](./public/preview.png)
+
 # CyberBento AI Monitor
 
 A **cross-platform, Cyber Tech Dark Mode Bento Grid dashboard** built with **React**, **Tailwind CSS v4**, **Framer Motion**, and a zero-dependency **Node.js Bridge Server** (`server.js`) for **Universal AI CLI Auto-Detection**, live workspace file-activity streaming, and bidirectional `TASK.md` synchronization.
